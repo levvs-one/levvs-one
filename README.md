@@ -8,7 +8,7 @@ A free VPN client for Windows, Linux and Android, with sing-box, Xray and mihomo
 
 <br>
 
-<a href="https://github.com/levvs-one/bolt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/levvs-one/bolt/main/docs/images/home-1440x900-dark.png"><img src="https://raw.githubusercontent.com/levvs-one/bolt/main/docs/images/home-1440x900-light.png" width="76.2%" alt="Bolt dashboard: clients online, nodes and traffic"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/levvs-one/bolt/main/docs/images/subscription-page-phone-dark.png"><img src="https://raw.githubusercontent.com/levvs-one/bolt/main/docs/images/subscription-page-phone-light.png" width="22%" alt="The subscription page a client sees on a phone"></picture></a>
+<a href="https://github.com/levvs-one/bolt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/levvs-one/bolt/main/docs/images/home-1440x900-dark.png"><img src="https://raw.githubusercontent.com/levvs-one/bolt/main/docs/images/home-1440x900-light.png" width="76.2%" alt="Bolt dashboard: clients online, nodes and traffic"></picture></a>&nbsp;<a href="https://github.com/levvs-one/bolt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/levvs-one/bolt/main/docs/images/subscription-page-phone-dark.png"><img src="https://raw.githubusercontent.com/levvs-one/bolt/main/docs/images/subscription-page-phone-light.png" width="22%" alt="The subscription page a client sees on a phone"></picture></a>
 
 ### [Bolt](https://github.com/levvs-one/bolt)
 
